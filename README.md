@@ -1,18 +1,25 @@
-# Portfolio (React + Vite)
+# Krushna Navale | Portfolio
 
-## Run
-```bash
-npm install
-npm run dev      # http://localhost:5173
-npm run build    # production build in /dist
-```
+Welcome to my developer portfolio!
 
-## Edit
-- **All content lives in `src/data.js`.** Search for `TODO` and replace every placeholder.
-- Resume: put your PDF at `public/resume.pdf`.
-- Colors: CSS variables at the top of `src/styles.css`.
-- New project: copy a block in `projects` inside `src/data.js`. Empty `github` / `demo` hide their buttons.
-- Page title and OG tags: `index.html`.
+## About Me
 
-## Deploy (free)
-- **Vercel / Netlify:** push to GitHub, import the repo. Build command `npm run build`, output `dist`.
+Final-year Computer Engineering student interested in
+Software Engineering, Java Full Stack Development, and Cloud Technologies.
+
+## Skills
+
+- Java
+- Spring Boot
+- REST APIs
+- React
+- MySQL
+- AWS and DevOps
+
+## Projects
+
+Explore my repositories to see my projects and development work.
+
+## Contact
+
+- GitHub: https://github.com/krushnanavale6-creator
