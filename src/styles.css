@@ -19,7 +19,7 @@ nav{display:flex;gap:4px}nav a{padding:6px 12px;border-radius:99px;font-size:15p
 .status{display:inline-flex;align-items:center;gap:10px;margin:0 0 20px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:14px;background:var(--surface)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 var(--teal);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 8px transparent}}
-h1{font-size:clamp(44px,7vw,84px);font-weight:800}h1 span{color:var(--teal);font-size:.55em;font-weight:700;letter-spacing:-.01em}
+
 .lead{font-size:clamp(19px,2.2vw,24px);margin:24px 0 8px;max-width:30em;font-weight:500}.intro{max-width:34em;margin:0 0 28px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}.soc{display:flex;gap:18px;margin-top:28px;color:var(--muted)}.soc a:hover{color:var(--teal)}
 .cap{font-size:14px;margin:0 0 10px}

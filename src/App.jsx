@@ -5,13 +5,14 @@ import useTheme from "./hooks/useTheme";
 import useActive from "./hooks/useActive";
 import { nav } from "./constants/nav";
 import Navbar from "./components/Navbar";
-import RequestFlow from "./components/RequestFlow";
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Journey from "./components/Journey";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Hero from "./components/Hero";
+import RequestFlow from "./components/RequestFlow";
 
 export default function App() {
   const [theme, toggle] = useTheme();
@@ -21,7 +22,8 @@ export default function App() {
       <a className="skip" href="#about">Skip to content</a>
       <Navbar theme={theme} toggle={toggle} active={active} />
       <main id="top">
-        {/* hero section is still here, that's Step 11 */}
+        <Hero/>
+        <RequestFlow/>
         <About />
         <Skills />
         <Projects />

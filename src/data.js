@@ -4,24 +4,23 @@
 // ============================================================
 
 export const me = {
-  name: "Krushna",                         // TODO: full name
-  role: "Full-Stack Java Developer",
-  headline: "I build Spring Boot and React systems, and deploy them on AWS.",
+  name: "Krushna Navale",                         // TODO: full name
+  role: "Software Developer | Java Full-Stack-Developer | Cloud",
+  headline: "Building full-stack applications and deploying them on AWS.",
   intro:
-    "Final-year Computer Engineering student. I learn by building real systems and debugging them: REST APIs, JPA relationships, payments, cloud deployment.",
-  status: "Open to internships and full-time roles", // TODO: add graduation year
+    "Final-year Computer Engineering student focused on Java, Spring Boot, React, and cloud technologies. I build REST APIs, integrate databases and application features, and deploy full-stack projects on AWS. I enjoy solving practical engineering problems and continuously improving my skills.", // TODO: add graduation year
   location: "India",                       // TODO: city
-  email: "you@example.com",                // TODO
-  github: "https://github.com/your-username",     // TODO
-  linkedin: "https://linkedin.com/in/your-username", // TODO
+  email: "krushnanvale.com",                // TODO
+  github: "https://github.com/krushnanavale6-creator",     // TODO
+  linkedin: "https://linkedin.com/in/krushna-navale-765843368", // TODO
   resume: "/resume.pdf",                   // TODO: put your PDF at public/resume.pdf
   about: [
     "I am a final-year Computer Engineering student focused on backend development with Java and Spring Boot, and full-stack work with React.",
     "My strongest learning comes from shipping: I built a hotel booking platform end to end, integrated payments, stored media on S3, and I am now learning AWS by deploying real projects instead of memorising services.",
   ],
   facts: [
-    ["Focus", "Java backend, full-stack, AWS and DevOps"],
-    ["Looking for", "Internships and junior developer roles"],
+    ["Focus", "Java backend, full-stack, AWS and DevOps, Cloud"],
+    ["Looking for", "Internships and full time roles"],
     ["Based in", "India (open to relocate)"],           // TODO
     ["Languages", "English, Hindi, Marathi"],            // TODO
   ],
@@ -39,7 +38,7 @@ export const flow = [
 export const skills = [
   { group: "Backend", items: [["Java", "Daily"], ["Spring Boot", "Daily"], ["Spring Data JPA / Hibernate", "Daily"], ["REST APIs", "Daily"], ["Spring Security + JWT", "Learning"]] },
   { group: "Frontend", items: [["React", "Daily"], ["JavaScript (ES6+)", "Daily"], ["Tailwind CSS", "Comfortable"], ["HTML / CSS", "Comfortable"], ["Vite", "Comfortable"]] },
-  { group: "Cloud and DevOps", items: [["AWS EC2", "Learning"], ["AWS S3", "Comfortable"], ["Linux and SSH", "Learning"], ["Nginx", "Learning"], ["Git and GitHub", "Daily"], ["Docker", "Learning"]] },
+  { group: "Cloud and DevOps", items: [["AWS","Comfortable"], ["Linux and SSH","Comfortable"], ["Nginx","Comfortable"], ["Git and GitHub", "Daily"], ["Docker", "Learning"]] },
   { group: "Data", items: [["MySQL", "Comfortable"], ["SQL", "Comfortable"], ["Data structures and algorithms", "Comfortable"]] },
   // TODO: adjust levels honestly. Recruiters will probe anything marked "Daily".
 ];
@@ -62,19 +61,6 @@ export const projects = [
     demo: "",   // TODO: live link (deploy it, this matters)
   },
   {
-    title: "A11yBrowse: accessibility-driven browser automation",
-    category: "Backend / AI",
-    status: "Built",
-    summary: "Middleware that uses the browser accessibility tree (AXTree, WCAG semantics) to give LLMs a structured view of a page for browser automation.",
-    highlights: [
-      "Uses accessibility infrastructure instead of brittle CSS selectors or screenshots.",
-      "Presented to a panel with a prepared walkthrough and Q&A.",
-    ],
-    stack: ["Accessibility tree", "WCAG", "LLM", "Browser automation"], // TODO: add language/frameworks
-    github: "",
-    demo: "",
-  },
-  {
     title: "Three-tier deployment on AWS EC2",
     category: "Cloud and DevOps",
     status: "In progress",
@@ -92,26 +78,27 @@ export const projects = [
 ];
 
 export const learning = {
-  now: "AWS, by building: single-EC2 deployment first, then managed services.",
-  next: ["RDS and S3 with IAM roles", "Docker", "CI/CD with GitHub Actions"], // TODO: edit to your real plan
+  now: "Devops, by building: single-EC2 deployment first, then managed services.",
+  next: [ "Docker", "CI/CD with GitHub Actions"], // TODO: edit to your real plan
 };
 
 export const journey = {
   experience: [
     // TODO: add internships, freelance, open source. Delete this block if none yet.
-    { when: "Month Year to Month Year", title: "Role title", org: "Company", points: ["What you built, with a number if you have one.", "Tech used and what you owned."] },
+    { when: "september 2025 to march 2026", title: "Java developer intern", org: "Technobrilliant learning solutions", points: ["What you built, with a number if you have one.", "Tech used and what you owned."] },
   ],
   education: [
-    { when: "2022 to 2026", title: "B.E. / B.Tech in Computer Engineering", org: "Your University", points: ["CGPA: X.X  (TODO)", "Relevant: DBMS, OS, Computer Networks, DSA, OOP"] }, // TODO
+    { when: "2023 to 2027", title: "B.E in Computer Engineering", org: "Navsahyadri education society's group of institutions , pune", points: ["CGPA: 8.3 ", "Relevant: DBMS, OS, Computer Networks, DSA, OOP"] }, // TODO
   ],
 };
 
 export const certs = [
   // TODO: replace with real ones, or delete the section entry in App.jsx
-  { name: "AWS Cloud Practitioner (target)", by: "Amazon Web Services", link: "" },
+  { name: "Microsoft Azure AZ-900", by: "Microsoft" },
 ];
 
 export const achievements = [
   // TODO: hackathons, coding profiles, rankings, talks
-  "Presented A11yBrowse to a technical panel",
+  "Solved 50+ Dsa problems on LeetCode",
+  "Participated in Hackathon organized SIH 2025",
 ];
