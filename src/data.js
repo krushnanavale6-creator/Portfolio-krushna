@@ -10,10 +10,10 @@ export const me = {
   intro:
     "Final-year Computer Engineering student focused on Java, Spring Boot, React, and cloud technologies. I build REST APIs, integrate databases and application features, and deploy full-stack projects on AWS. I enjoy solving practical engineering problems and continuously improving my skills.", // TODO: add graduation year
   location: "India",                       // TODO: city
-  email: "krushnanvale.com",                // TODO
+  email: "krushnanvale@gmail.com",                // TODO
   github: "https://github.com/krushnanavale6-creator",     // TODO
   linkedin: "https://linkedin.com/in/krushna-navale-765843368", // TODO
-  resume: "/resume.pdf",                   // TODO: put your PDF at public/resume.pdf
+  resume: "/Krushna_Navale_Resume(4).pdf",                   // TODO: put your PDF at public/resume.pdf
   about: [
     "I am a final-year Computer Engineering student focused on backend development with Java and Spring Boot, and full-stack work with React.",
     "My strongest learning comes from shipping: I built a hotel booking platform end to end, integrated payments, stored media on S3, and I am now learning AWS by deploying real projects instead of memorising services.",
